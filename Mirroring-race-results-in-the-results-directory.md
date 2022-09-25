@@ -11,4 +11,4 @@ In most cases, it is preferable to link directly to results on NIRCA, for exampl
 </tr>
 ```
 
-However, not all races provide permanent links. To make sure that past race results are available for as long as possible, it may be necessary to mirror results on our own site. You can do this by adding PDFs of race results underneath `./virginia.clubrunning.org/static/results/<year>/<meet>/<filename>` (this path purely by convention).
+However, not all races provide permanent links. To make sure that past race results are available for as long as possible, it may be necessary to mirror results on our own site. You can do this by adding PDFs of race results underneath `./virginia.clubrunning.org/static/results/<year>/<meet>/<filename>` and linking to them on the meets page.
